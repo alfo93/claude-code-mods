@@ -1,0 +1,7 @@
+{
+  "name": "screen-share",
+  "version": "0.1.0",
+  "description": "/screenshare on: oscura sullo schermo email, telefoni, IBAN, codici fiscali, carte, chiavi e password",
+  "types": "./types/index.d.ts",
+  "dependencies": ["switchboard"]
+}

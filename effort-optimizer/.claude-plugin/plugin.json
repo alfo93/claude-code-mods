@@ -1,0 +1,9 @@
+{
+  "name": "effort-optimizer",
+  "version": "0.1.0",
+  "description": "Legge ogni prompt e sceglie da sola l'effort giusto (low, medium, high, xhigh)",
+  "dependencies": [
+    "switchboard"
+  ],
+  "types": "./types/index.d.ts"
+}

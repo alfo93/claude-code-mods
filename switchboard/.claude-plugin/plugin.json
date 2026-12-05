@@ -1,0 +1,6 @@
+{
+  "name": "switchboard",
+  "version": "0.1.0",
+  "description": "Pannello con tutte le mod: accendile e spegnile con un clic (/mods)",
+  "types": "./types/index.d.ts"
+}

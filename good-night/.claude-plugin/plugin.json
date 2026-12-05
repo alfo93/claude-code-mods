@@ -1,0 +1,7 @@
+{
+  "name": "good-night",
+  "version": "0.1.0",
+  "description": "/goodnight 2M 07:30: limite di token per i lavori notturni; a limite raggiunto ferma Claude fino al mattino",
+  "types": "./types/index.d.ts",
+  "dependencies": ["switchboard"]
+}

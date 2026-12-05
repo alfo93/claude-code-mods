@@ -1,0 +1,7 @@
+{
+  "name": "where-am-i",
+  "version": "0.1.0",
+  "description": "Riga fissa sopra il prompt: obiettivo, cosa è fatto, cosa sta succedendo e il prossimo passo (/dove)",
+  "types": "./types/index.d.ts",
+  "dependencies": ["switchboard"]
+}

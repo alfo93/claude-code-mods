@@ -1,0 +1,6 @@
+{
+  "name": "brain-dump",
+  "version": "0.1.0",
+  "description": "/brain <testo dettato>: fa 2-3 domande e riscrive il prompt con la struttura consigliata da Anthropic",
+  "dependencies": ["switchboard"]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "claude-code-mods",
+  "owner": {
+    "name": "alfo93"
+  },
+  "plugins": [
+    {
+      "name": "brain-dump",
+      "source": "./brain-dump"
+    },
+    {
+      "name": "chat-inventory",
+      "source": "./chat-inventory"
+    },
+    {
+      "name": "effort-optimizer",
+      "source": "./effort-optimizer"
+    },
+    {
+      "name": "good-night",
+      "source": "./good-night"
+    },
+    {
+      "name": "reflect",
+      "source": "./reflect"
+    },
+    {
+      "name": "screen-share",
+      "source": "./screen-share"
+    },
+    {
+      "name": "switchboard",
+      "source": "./switchboard"
+    },
+    {
+      "name": "where-am-i",
+      "source": "./where-am-i"
+    }
+  ]
+}

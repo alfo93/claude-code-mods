@@ -1,0 +1,7 @@
+{
+  "name": "chat-inventory",
+  "version": "0.1.0",
+  "description": "Pannello Inventario: attività da fare e fatte della sessione, come in Cowork (/inventario)",
+  "types": "./types/index.d.ts",
+  "dependencies": ["switchboard"]
+}

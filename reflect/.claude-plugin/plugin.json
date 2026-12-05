@@ -1,0 +1,6 @@
+{
+  "name": "reflect",
+  "version": "0.1.0",
+  "description": "Regole tue, globali o per progetto, che Claude rilegge a ogni messaggio (/regola, /regole)",
+  "dependencies": ["switchboard"]
+}
